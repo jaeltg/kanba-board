@@ -1,0 +1,9 @@
+.board {
+   display: grid;
+   grid-template-columns: 1fr 1fr 1fr;
+   grid-template-columns: repeat(3, 1fr); /* cleaner */                           /* spacing between columns */
+   width: 100%;                            /* full container width */
+   min-height: 100vh;   
+   gap: 16;
+   margin: 16;
+}
