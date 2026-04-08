@@ -1,0 +1,7 @@
+.card {
+    padding: 0.8rem;
+    margin: 0.5rem 0rem;
+    background-color: #fff;
+    border-radius: 0.5rem;
+    box-shadow: 0rem 0.2rem 0.4rem rgba(0, 0, 0, 0.1);
+}

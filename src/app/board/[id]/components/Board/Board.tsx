@@ -1,12 +1,24 @@
+import React from 'react';
 import Column from '../Column/Column';
-import styles from './Board.module.css';
+import styles from './Board.module.css'
 
-export default function Board() {
+
+interface BoardProps {
+  title: string;
+  columns: { title: string; cards: string[] }[];  // Each column has a title and a list of cards
+}
+
+const Board = ({ title, columns }: BoardProps) => {
   return (
-    <div className={styles.board}>
-        <Column />
-        <Column />
-        <Column />
+    <div>
+      <h1>{title}</h1>
+      <div className={styles.board}>
+        {columns.map((column, index) => (
+          <Column key={index} title={column.title} cards={column.cards} />
+        ))}
+      </div>
     </div>
   );
-}
+};
+
+export default Board;
